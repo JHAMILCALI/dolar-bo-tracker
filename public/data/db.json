@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T00:31:40.845396+00:00",
+  "lastUpdated": "2026-12-05T10:03:45.383468+00:00",
   "source": "https://dolarboliviahoy.com/",
   "records": [
     {
@@ -9601,19 +9601,24 @@
       "timestamp": "2026-12-05T00:31:40.845396+00:00",
       "compra": 12.32,
       "venta": 12.07
+    },
+    {
+      "timestamp": "2026-12-05T10:03:45.383468+00:00",
+      "compra": 12.31,
+      "venta": 12.09
     }
   ],
   "exchanges": [
     {
       "name": "Compra",
-      "compra": 12.17,
+      "compra": 12.19,
       "venta": 12.07,
       "url": null
     },
     {
       "name": "Venta",
-      "compra": 12.07,
-      "venta": 12.15,
+      "compra": 12.09,
+      "venta": 12.12,
       "url": null
     }
   ]
